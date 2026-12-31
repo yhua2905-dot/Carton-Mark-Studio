@@ -1,0 +1,17 @@
+CartonMark Studio - Windows 11 EXE build
+
+1. Upload all files and folders in this project directory to the root of your GitHub repository (main branch).
+2. Open the repository's Actions tab.
+3. Select "Build CartonMark Studio for Windows".
+4. Click "Run workflow" if the push did not start it automatically.
+5. Wait for the run to complete successfully.
+6. Open the completed workflow run and download the artifact:
+   CartonMarkStudio-Windows11-x64
+7. Extract the downloaded artifact ZIP. Run CartonMarkStudio.exe inside the extracted folder.
+
+The artifact is a Windows x64 onedir application. Keep the entire folder together.
+It bundles Python and Python packages; it does not guarantee OCR runtime or Office
+rendering engines are bundled. Tesseract is required for image/scanned-PDF OCR.
+LibreOffice improves DOC/DOCX/XLS/XLSX layout conversion.
+This build has not yet been compiled or runtime-tested; GitHub Actions performs
+the Windows build and reports errors if any.
