@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CartonMark Studio V1.0</title><link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><div class="brand">CartonMark Studio <span>V1.0 · 本地版</span></div><div class="privacy">文件在本机处理</div></header>
+<main>
+<section class="intro"><h1>唛头识别与矢量转换</h1><p>上传原始文件，核对识别内容与版面，再生成可编辑 SVG。</p></section>
+<section class="upload panel">
+<label id="dropzone" class="dropzone">
+<input id="files" type="file" multiple accept=".doc,.docx,.xls,.xlsx,.pdf,.jpg,.jpeg,.png">
+<div class="uploadicon">＋</div><strong>选择文件，或拖放到这里</strong>
+<p>Word / Excel / PDF / JPG / PNG · 支持多文件 · 单个文件最大 50MB</p>
+</label>
+<div class="actions"><button id="uploadBtn" class="primary" disabled>上传并识别</button><span id="status">等待上传文件</span></div>
+</section>
+<section id="workspace" class="workspace hidden">
+<aside class="panel doclist"><h2>文件列表</h2><div id="docItems"></div></aside>
+<section class="panel editor">
+<div class="editorhead"><div><h2 id="docTitle">识别结果</h2><p id="pageInfo">选择文件查看</p></div><button id="exportBtn" class="primary" disabled>生成 SVG</button></div>
+<div id="warnings"></div>
+<div class="previewwrap"><div id="preview" class="preview"></div></div>
+<h3>文字与图形对象</h3><p class="hint">可修改文字内容及位置。此处不提供完整排版设计功能。</p>
+<div id="elements"></div>
+</section>
+</section>
+<footer>CartonMark Studio V1.0 · 本地运行 · SVG 文字保持可编辑</footer>
+</main>
+<script src="/static/app.js"></script>
+</body></html>
